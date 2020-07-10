@@ -39,11 +39,12 @@ Kemudian masuk ke browser ketik `localhost/phpMyAdmin `atau kalian juga bisa bua
 
 ![image](https://user-images.githubusercontent.com/62320821/87164456-fd8d6e00-c2f2-11ea-9ca6-c4adbde635f4.png)
 
+![image](https://user-images.githubusercontent.com/62320821/87173322-c3769900-c2ff-11ea-9dab-31e369f92f9b.png)
+
 Lalu kita buka kode editor di sini saya menggunakan `Sublime text`, kemudian kita pindahkan `ci4App` yang sudah kita download tadi dengan di drag ke Sublime text. Setelah itu buka folder `app > config > database.php `, Lalu kita isi data dari database yang sudah kita buat tadi, jangan sampai keliru nama database nya.
 
 ![image](https://user-images.githubusercontent.com/62320821/87164575-2150b400-c2f3-11ea-9465-c6afefb9363e.png)
 
-![image](https://user-images.githubusercontent.com/62320821/87173322-c3769900-c2ff-11ea-9dab-31e369f92f9b.png)
 Setelah di konfigurasikan, kita akan membuat `model` terlebih dahulu. `Klik kanan > new file.` Kita beri nama file nya `M_user.php` lalu save. Disini kita mengisi strukturnya  dengan codingan di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/87164869-85737800-c2f3-11ea-80cb-3821154e4ac7.png)
