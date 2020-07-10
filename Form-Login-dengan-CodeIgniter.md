@@ -34,4 +34,32 @@ selanjutnya kita membuat `form login` dengan menggunakan CodeIgniter 4. Sebelumn
 
 ![image](https://user-images.githubusercontent.com/62320821/87163018-eea5bc00-c2f0-11ea-8d9d-044894487238.png)
 
-Kemudian masuk ke browser ketik `localhost/phpMyAdmin `atau kalian juga bisa buat di `sqlyog`. Lalu kita membuat database, disini saya sudah membuat database dengan nama database nya yaitu praktikum. Kemudian di dalam nya ada tabel user. 
+Kemudian masuk ke browser ketik `localhost/phpMyAdmin `atau kalian juga bisa buat di `sqlyog`. Lalu kita membuat database, disini saya sudah membuat database dengan nama database nya yaitu `loginform`. Kemudian di dalam nya ada tabel user. 
+
+![image](https://user-images.githubusercontent.com/62320821/87164456-fd8d6e00-c2f2-11ea-9ca6-c4adbde635f4.png)
+
+Lalu kita buka kode editor di sini saya menggunakan `Sublime text`, kemudian kita pindahkan `ci4App` yang sudah kita download tadi dengan di drag ke Sublime text. Setelah itu buka folder `app > config > database.php `, Lalu kita isi data dari database yang sudah kita buat tadi, jangan sampai keliru nama database nya.
+
+![image](https://user-images.githubusercontent.com/62320821/87164575-2150b400-c2f3-11ea-9465-c6afefb9363e.png)
+
+Setelah di konfigurasikan, kita akan membuat `model` terlebih dahulu. `Klik kanan > new file.` Kita beri nama file nya `M_user.php` lalu save. Disini kita mengisi strukturnya  dengan codingan di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/87164869-85737800-c2f3-11ea-80cb-3821154e4ac7.png)
+
+Selanjutnya kita akan membuat `Controllers`, kemudian `klik kanan pada Controllers > new file`, lalu kita buat nama file nya dengan nama `Login.php.` 
+
+![image](https://user-images.githubusercontent.com/62320821/87165023-bf447e80-c2f3-11ea-8336-65d5f7ba6876.png)
+
+Kemudian kita buat views nya terlebih dahulu, dengan `klik kanan pada views > new file > user_form.php.` disini kita bisa menggunakan boostrap yaitu `form`, kemudian kita bisa coppy form nya sesuai yang di inginkan. Lalu kita tinggal edit codingannya
+
+![image](https://user-images.githubusercontent.com/62320821/87165053-cc616d80-c2f3-11ea-9b40-6f8a1b368093.png)
+
+![image](https://user-images.githubusercontent.com/62320821/87165186-003c9300-c2f4-11ea-909f-89842f514e5f.png)
+
+Untuk mengakses data yang sudah kita buat tadi, buka `cmd` dan pastikan berada di dalam `htdocs` , nama projek kalian. Kemudian tuliskan perintah `php spark serve `
+
+![image](https://user-images.githubusercontent.com/62320821/87165273-1ea28e80-c2f4-11ea-9065-4ea5d974fb54.png)
+
+Cara mengakses views yang kita buat, kemudian kita bisa buka browser lalu` http://localhost:8080/Login` Maka ini tampilan form yang kita buat tadi, seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/87165295-26623300-c2f4-11ea-88cd-7655de7fa236.png)
