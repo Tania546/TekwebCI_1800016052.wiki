@@ -63,3 +63,29 @@ Untuk mengakses data yang sudah kita buat tadi, buka `cmd` dan pastikan berada d
 Cara mengakses views yang kita buat, kemudian kita bisa buka browser lalu` http://localhost:8080/Login` Maka ini tampilan form yang kita buat tadi, seperti gambar di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/87165295-26623300-c2f4-11ea-88cd-7655de7fa236.png)
+
+Kemudian kita buat function di dalam login
+
+![image](https://user-images.githubusercontent.com/62320821/87166345-a76dfa00-c2f5-11ea-94ef-2b386f32d672.png)
+
+Lalu kita buat views nya terlebih dahulu , `views > new file > user_view.php.` disini kita bisa menggunakan bootstarp yaitu `jumbotron`
+
+![image](https://user-images.githubusercontent.com/62320821/87166421-bf457e00-c2f5-11ea-8f71-40c96cf5cc14.png)
+
+Kemudian kita buat controllers nya dengan cara `klik kanan pada controllers > new file > User.php`
+
+![image](https://user-images.githubusercontent.com/62320821/87166443-ca98a980-c2f5-11ea-9b32-1ce7b3f05f14.png)
+
+Maka kita lihat hasilnya dengan buka browser lalu ketik `http://localhost:8080/User` kemudian views dari user nya sudah tampil, seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/87166508-df753d00-c2f5-11ea-86b9-bdb5ae35909c.png)
+
+Kemudian kita membuat `fungsi logout`, dengan mengganti tulisan `Learn more` menjadi `Logout` , seperti gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/62320821/87166552-ee5bef80-c2f5-11ea-82b2-121760dca841.png)
+
+![image](https://user-images.githubusercontent.com/62320821/87166589-00d62900-c2f6-11ea-9f8d-f142e4e3a98e.png)
+
+Kemudian kita akan mencoba `Login` , disini kita cek terlebih dahulu email dan password 
+
+
