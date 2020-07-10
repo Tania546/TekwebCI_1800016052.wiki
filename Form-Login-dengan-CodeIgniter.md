@@ -28,3 +28,10 @@ Selanjutnya kita buka cmd baru, kemudian untuk mejalankan nya kita bisa tulis pe
 
 Untuk mengetes hasil instalasi gunakan browser dan buka alamat: `http://localhost:8080`
 
+![image](https://user-images.githubusercontent.com/62320821/87162993-e5b4ea80-c2f0-11ea-8ddc-324a3c010ea7.png)
+
+selanjutnya kita membuat `form login` dengan menggunakan CodeIgniter 4. Sebelumnya kita harus mempersiapkan database terlebih dahulu. Jangan lupa menghidupkan xampp terlebih dahulu
+
+![image](https://user-images.githubusercontent.com/62320821/87163018-eea5bc00-c2f0-11ea-8d9d-044894487238.png)
+
+Kemudian masuk ke browser ketik `localhost/phpMyAdmin `atau kalian juga bisa buat di `sqlyog`. Lalu kita membuat database, disini saya sudah membuat database dengan nama database nya yaitu praktikum. Kemudian di dalam nya ada tabel user. 
