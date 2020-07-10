@@ -80,12 +80,16 @@ Maka kita lihat hasilnya dengan buka browser lalu ketik `http://localhost:8080/U
 
 ![image](https://user-images.githubusercontent.com/62320821/87166508-df753d00-c2f5-11ea-86b9-bdb5ae35909c.png)
 
-Kemudian kita membuat `fungsi logout`, dengan mengganti tulisan `Learn more` menjadi `Logout` , seperti gambar di bawah ini :
+Kemudian kita membuat `fungsi logout`, dengan mengganti tulisan `Learn more` menjadi `Logout`,seperti gambar di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/87166552-ee5bef80-c2f5-11ea-82b2-121760dca841.png)
 
 ![image](https://user-images.githubusercontent.com/62320821/87166589-00d62900-c2f6-11ea-9f8d-f142e4e3a98e.png)
 
-Kemudian kita akan mencoba `Login` , disini kita cek terlebih dahulu email dan password 
+Kemudian kita akan mencoba `Login` , disini kita cek terlebih dahulu email dan password. Maka buka di browser `localhost:8080/login`
 
+![image](https://user-images.githubusercontent.com/62320821/87171241-9b396b00-c2fc-11ea-80c6-86d3f7c46eb1.png)
 
+Maka kita membuat gagal Login. Kita masuk di bagian `Login.php` , maka jika gagal kita beri session. Ketika gagal maka akan muncul pemberitahuan `Username / password salah`
+
+![image](https://user-images.githubusercontent.com/62320821/87171749-53ffaa00-c2fd-11ea-95fa-76e49978d4d6.png)
