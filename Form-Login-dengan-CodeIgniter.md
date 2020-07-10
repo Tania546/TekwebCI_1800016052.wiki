@@ -34,6 +34,7 @@ selanjutnya kita membuat `form login` dengan menggunakan CodeIgniter 4. Sebelumn
 
 ![image](https://user-images.githubusercontent.com/62320821/87163018-eea5bc00-c2f0-11ea-8d9d-044894487238.png)
 
+
 Kemudian masuk ke browser ketik `localhost/phpMyAdmin `atau kalian juga bisa buat di `sqlyog`. Lalu kita membuat database, disini saya sudah membuat database dengan nama database nya yaitu `loginform`. Kemudian di dalam nya ada tabel user. 
 
 ![image](https://user-images.githubusercontent.com/62320821/87164456-fd8d6e00-c2f2-11ea-9ca6-c4adbde635f4.png)
@@ -42,6 +43,7 @@ Lalu kita buka kode editor di sini saya menggunakan `Sublime text`, kemudian kit
 
 ![image](https://user-images.githubusercontent.com/62320821/87164575-2150b400-c2f3-11ea-9465-c6afefb9363e.png)
 
+![image](https://user-images.githubusercontent.com/62320821/87173322-c3769900-c2ff-11ea-9dab-31e369f92f9b.png)
 Setelah di konfigurasikan, kita akan membuat `model` terlebih dahulu. `Klik kanan > new file.` Kita beri nama file nya `M_user.php` lalu save. Disini kita mengisi strukturnya  dengan codingan di bawah ini :
 
 ![image](https://user-images.githubusercontent.com/62320821/87164869-85737800-c2f3-11ea-80cb-3821154e4ac7.png)
